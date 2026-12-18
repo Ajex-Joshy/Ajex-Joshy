@@ -1,48 +1,41 @@
-# Hello, I'm Ajex Joshy 👋  
-### MERN-Wired | Code Craftsman | Building the Future, One Commit at a Time
+# Ajex Joshy
+
+**AI Full-Stack Engineer · Product Builder**  
+*An Engineer by craft. A Generalist by mentality. A Builder by instinct.*
+
+🌐 **[ajexjoshy.com](https://ajexjoshy.com)** · 💼 **[LinkedIn](https://linkedin.com/in/ajexjoshy)** · ✉️ **[me@ajexjoshy.com](mailto:me@ajexjoshy.com)**
 
 ---
 
-## 👨‍💻 About Me
+### About
 
-- 🚀 Full-stack developer in training at **Brototype**, Kerala  
-- 🛠 Currently mastering the **MERN Stack**  
-- 🧠 Passionate about **clean code** and **scalable systems**  
-- ⚙️ Building projects that solve real-world problems  
-- 🎮 Lifelong learner | 🧩 Tech explorer | ☕ Coffee enthusiast  
+I build digital products, explore emerging technologies, and turn complex problems into practical solutions. My work spans full-stack engineering, distributed backend systems, AI agent orchestration, and application security.
+
+- **Currently building:** **STAB** & exploring AI security systems
+- **Focus:** Distributed systems, AI agents, clean architecture, and product engineering
+- **Portfolio & Case Studies:** [ajexjoshy.com/work](https://ajexjoshy.com/work) · [About](https://ajexjoshy.com/about) · [Notes](https://ajexjoshy.com/notes)
 
 ---
 
-## 🧰 Tech Stack
+### Selected Work
+
+| Project | What it is | Link |
+| :--- | :--- | :--- |
+| **STAB** | AI-driven security assessment & automated GitHub PR remediation platform | [Live](https://stab.ajexjoshy.com) · [Case Study](https://ajexjoshy.com/work/stab) |
+| **spotQ** | Microservices-based smart restaurant queue, ordering & ML ETA platform | [Case Study](https://ajexjoshy.com/work/spotq) |
+| **11Jersey** | Conversational RAG e-commerce storefront powered by LangGraph & Pinecone | [Case Study](https://ajexjoshy.com/work/11jersey) |
+
+---
+
+### Core Stack
+
+`TypeScript` · `Next.js` · `React` · `Node.js` · `Python` · `FastAPI` · `PostgreSQL` · `Redis` · `RabbitMQ` · `Docker` · `Kubernetes` · `LangGraph` · `Pinecone`
+
+---
+
+### GitHub Stats
 
 <p align="left">
-  <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Express.js-%23000000.svg?style=for-the-badge&logo=express&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-%237952b3.svg?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-%23007ACC.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Ajex-Joshy&show_icons=true&theme=tokyonight" height="165" alt="Ajex Joshy GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Ajex-Joshy&theme=tokyonight&hide_border=false" height="165" alt="Ajex Joshy GitHub streak" />
 </p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ajex-Joshy&show_icons=true&theme=tokyonight" height="170">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Ajex-Joshy&theme=tokyonight&hide_border=false" height="170">
-</p>
-
----
-
-## 📫 Let's Connect!
-
-- LinkedIn: https://www.linkedin.com/in/ajexjoshy/
-- Portfolio: Under construction 🛠️  
-- Drop a star ⭐ if you like what I build!
