@@ -23,7 +23,7 @@ I build digital products, explore emerging technologies, and turn complex proble
 | :--- | :--- | :--- |
 | **STAB** | AI-driven security assessment & automated GitHub PR remediation platform | [Live](https://stab.ajexjoshy.com) · [Case Study](https://ajexjoshy.com/work/stab) |
 | **spotQ** | Microservices-based smart restaurant queue, ordering & ML ETA platform | [Case Study](https://ajexjoshy.com/work/spotq) |
-| **HeroPass** | Verified membership and benefits platform for members, merchants, and admins | [Live](https://heropass.vercel.app) · [Repo](https://github.com/Ajex-Joshy/heropass) |
+| **HeroPass** | Verified digital membership & QR-based benefits platform for frontline professionals | [Live](https://heropass.in) · [Case Study](https://ajexjoshy.com/work/heropass) |
 
 ---
 
